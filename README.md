@@ -13,7 +13,7 @@
 
 ### 🎯 Career Objective
 
-I’m a passionate ML Engineer and Full-Stack Developer currently working as a **Data Scientist Intern at AgenixAI**. I specialize in building AI-powered products and real-world automation tools with a strong focus on usability, scalability, and impact. I’m driven by curiosity, creativity, and a deep desire to create intelligent systems that solve meaningful problems.
+I’m a passionate ML Engineer and Data Scientist currently working as a **Data Scientist Intern at AgenixAI**. I specialize in building AI-powered products and real-world automation tools with a strong focus on usability, scalability, and impact. I’m driven by curiosity, creativity, and a deep desire to create intelligent systems that solve meaningful problems.
 
 ---
 
